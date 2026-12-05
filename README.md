@@ -168,6 +168,64 @@ StockControl cuenta con una implementación funcional de sus módulos principale
 
 La validación completa de las funcionalidades, los permisos y los casos de error se documenta como parte de las pruebas del proyecto académico.
 
+## Versión final – Proyecto Integrador DMI
+
+StockControl 1.0.2 corresponde a la versión final del proyecto integrador de Desarrollo Móvil Integral, presentada en diciembre de 2026.
+
+| Característica | Información |
+|---|---|
+| Versión | 1.0.2 |
+| Version Code | 3 |
+| Application ID | com.stockcontrol.app |
+| Plataforma | Android |
+| SDK mínimo | API 24 |
+| SDK objetivo | API 36 |
+| Compilación | Release |
+| Formato de distribución | APK firmado |
+| Estrategia de distribución | Privada |
+| Rama final | entrega/dmi-final |
+
+### Generación del APK Release
+
+Para generar la versión final de Android se utilizaron los siguientes comandos:
+
+```bash
+npm run build
+npx cap sync android
+npx cap open android
+```
+
+Posteriormente, desde Android Studio se generó un APK firmado mediante la opción Build > Generate Signed App Bundle or APK, seleccionando la variante Release.
+
+El archivo de distribución se denomina `StockControl-v1.0.2.apk`.
+
+Las claves de firma y sus contraseñas se mantienen fuera del repositorio por motivos de seguridad.
+
+### Pruebas finales
+
+La versión Release fue instalada y probada en un dispositivo Android físico, verificando las principales funcionalidades:
+
+- Inicio y cierre de sesión.
+- Consulta del dashboard.
+- Registro y edición de productos.
+- Movimientos de entrada y salida.
+- Actualización de fotografía de perfil.
+- Instalación y ejecución independiente del APK.
+
+### Documentación final
+
+La documentación del proyecto incluye:
+
+- Documento técnico consolidado.
+- Matriz de pruebas funcionales.
+- Matriz de permisos.
+- Evidencias de compilación e instalación.
+- Estrategia de distribución privada.
+
+### Rama de entrega final
+
+https://github.com/andresmv123/StockControl/tree/entrega/dmi-final
+
 ## Derechos de autor
 
 Copyright © 2026 Pedro Andrés Morales Vázquez.
