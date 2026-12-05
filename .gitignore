@@ -88,3 +88,10 @@ src/environments/environment.prod.local.ts
 
 .vercel
 .env*
+
+# Android Release
+/android/app/release/
+
+# Android signing keys
+*.jks
+*.keystore
